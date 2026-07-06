@@ -1,0 +1,141 @@
+{
+	"actions": [],
+	"autoname": "format:FUEL-{YYYY}-{MM}-{#####}",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"vehicle",
+		"date",
+		"odometer",
+		"column_break_qty",
+		"quantity",
+		"full_tank",
+		"section_break_cost",
+		"unit_cost",
+		"total_cost",
+		"column_break_station",
+		"fuel_station",
+		"filled_by",
+		"section_break_consumption",
+		"consumption_since_last"
+	],
+	"fields": [
+		{
+			"fieldname": "vehicle",
+			"fieldtype": "Link",
+			"label": "Vehicle",
+			"options": "Vehicle",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "date",
+			"fieldtype": "Date",
+			"label": "Date",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "odometer",
+			"fieldtype": "Int",
+			"label": "Odometer (km)",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "column_break_qty",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "quantity",
+			"fieldtype": "Float",
+			"label": "Quantity (Litres)",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "full_tank",
+			"fieldtype": "Check",
+			"label": "Full Tank"
+		},
+		{
+			"fieldname": "section_break_cost",
+			"fieldtype": "Section Break",
+			"label": "Cost"
+		},
+		{
+			"fieldname": "unit_cost",
+			"fieldtype": "Currency",
+			"label": "Unit Cost"
+		},
+		{
+			"fieldname": "total_cost",
+			"fieldtype": "Currency",
+			"label": "Total Cost",
+			"read_only": 1
+		},
+		{
+			"fieldname": "column_break_station",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "fuel_station",
+			"fieldtype": "Data",
+			"label": "Fuel Station"
+		},
+		{
+			"fieldname": "filled_by",
+			"fieldtype": "Link",
+			"label": "Filled By",
+			"options": "Employee"
+		},
+		{
+			"fieldname": "section_break_consumption",
+			"fieldtype": "Section Break",
+			"label": "Consumption"
+		},
+		{
+			"fieldname": "consumption_since_last",
+			"fieldtype": "Float",
+			"label": "Consumption Since Last (km/l)",
+			"read_only": 1
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Fleet Fuel Log",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "date",
+	"sort_order": "DESC",
+	"states": []
+}

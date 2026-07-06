@@ -1,0 +1,173 @@
+{
+	"actions": [],
+	"allow_rename": 1,
+	"autoname": "format:TRIP-{YYYY}-{MM}-{#####}",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"is_submittable": 1,
+	"field_order": [
+		"vehicle_request",
+		"vehicle",
+		"driver",
+		"department",
+		"status",
+		"purpose",
+		"section_break_schedule",
+		"start_datetime",
+		"end_datetime",
+		"column_break_route",
+		"origin",
+		"destination",
+		"section_break_odometer",
+		"start_odometer",
+		"end_odometer",
+		"distance_km",
+		"amended_from"
+	],
+	"fields": [
+		{
+			"fieldname": "vehicle_request",
+			"fieldtype": "Link",
+			"label": "Vehicle Request",
+			"options": "Vehicle Request",
+			"read_only": 1,
+			"description": "Set automatically when this trip was created via dispatch; blank for ad hoc trips."
+		},
+		{
+			"fieldname": "vehicle",
+			"fieldtype": "Link",
+			"label": "Vehicle",
+			"options": "Vehicle",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "driver",
+			"fieldtype": "Link",
+			"label": "Driver",
+			"options": "Employee",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "department",
+			"fieldtype": "Link",
+			"label": "Department",
+			"options": "Department"
+		},
+		{
+			"fieldname": "status",
+			"fieldtype": "Select",
+			"label": "Status",
+			"options": "Planned\nIn Progress\nCompleted\nCancelled",
+			"default": "Planned",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "purpose",
+			"fieldtype": "Small Text",
+			"label": "Purpose"
+		},
+		{
+			"fieldname": "section_break_schedule",
+			"fieldtype": "Section Break",
+			"label": "Schedule"
+		},
+		{
+			"fieldname": "start_datetime",
+			"fieldtype": "Datetime",
+			"label": "Start Date/Time",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "end_datetime",
+			"fieldtype": "Datetime",
+			"label": "End Date/Time",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "column_break_route",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "origin",
+			"fieldtype": "Data",
+			"label": "Origin"
+		},
+		{
+			"fieldname": "destination",
+			"fieldtype": "Data",
+			"label": "Destination"
+		},
+		{
+			"fieldname": "section_break_odometer",
+			"fieldtype": "Section Break",
+			"label": "Odometer"
+		},
+		{
+			"fieldname": "start_odometer",
+			"fieldtype": "Int",
+			"label": "Start Odometer (km)"
+		},
+		{
+			"fieldname": "end_odometer",
+			"fieldtype": "Int",
+			"label": "End Odometer (km)"
+		},
+		{
+			"fieldname": "distance_km",
+			"fieldtype": "Float",
+			"label": "Distance (km)",
+			"read_only": 1
+		},
+		{
+			"fieldname": "amended_from",
+			"fieldtype": "Link",
+			"label": "Amended From",
+			"options": "Fleet Trip",
+			"read_only": 1
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Fleet Trip",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"amend": 1,
+			"cancel": 1,
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"submit": 1,
+			"write": 1
+		},
+		{
+			"amend": 1,
+			"cancel": 1,
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"submit": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": []
+}

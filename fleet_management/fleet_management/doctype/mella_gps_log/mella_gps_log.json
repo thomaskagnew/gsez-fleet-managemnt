@@ -1,0 +1,169 @@
+{
+	"actions": [],
+	"autoname": "naming_series:",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"naming_series",
+		"imei",
+		"timestamp",
+		"dt_tracker",
+		"column_break_meta",
+		"is_stop",
+		"stop_duration_minutes",
+		"section_break_position",
+		"lat",
+		"lng",
+		"altitude",
+		"angle",
+		"column_break_position",
+		"speed",
+		"odometer",
+		"engine",
+		"section_break_fuel",
+		"fuel_1",
+		"fuel_2",
+		"fuel_can_level_percent",
+		"fuel_can_level_value"
+	],
+	"fields": [
+		{
+			"fieldname": "naming_series",
+			"fieldtype": "Select",
+			"label": "Series",
+			"options": "LOG-.YYYY.-.MM.-.DD.-.####"
+		},
+		{
+			"fieldname": "imei",
+			"fieldtype": "Link",
+			"label": "Mella Vehicle",
+			"options": "Mella Vehicle",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "timestamp",
+			"fieldtype": "Datetime",
+			"label": "Timestamp (Server)",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "dt_tracker",
+			"fieldtype": "Datetime",
+			"label": "Timestamp (Tracker Device)"
+		},
+		{
+			"fieldname": "column_break_meta",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "is_stop",
+			"fieldtype": "Check",
+			"label": "Is Stop"
+		},
+		{
+			"fieldname": "stop_duration_minutes",
+			"fieldtype": "Int",
+			"label": "Stop Duration (Minutes)"
+		},
+		{
+			"fieldname": "section_break_position",
+			"fieldtype": "Section Break",
+			"label": "Position"
+		},
+		{
+			"fieldname": "lat",
+			"fieldtype": "Data",
+			"label": "Latitude"
+		},
+		{
+			"fieldname": "lng",
+			"fieldtype": "Data",
+			"label": "Longitude"
+		},
+		{
+			"fieldname": "altitude",
+			"fieldtype": "Data",
+			"label": "Altitude"
+		},
+		{
+			"fieldname": "angle",
+			"fieldtype": "Data",
+			"label": "Heading (Degrees)"
+		},
+		{
+			"fieldname": "column_break_position",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "speed",
+			"fieldtype": "Float",
+			"label": "Speed (km/h)",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "odometer",
+			"fieldtype": "Float",
+			"label": "Odometer (km)"
+		},
+		{
+			"fieldname": "engine",
+			"fieldtype": "Select",
+			"label": "Engine",
+			"options": "\non\noff"
+		},
+		{
+			"fieldname": "section_break_fuel",
+			"fieldtype": "Section Break",
+			"label": "Fuel"
+		},
+		{
+			"fieldname": "fuel_1",
+			"fieldtype": "Float",
+			"label": "Fuel 1"
+		},
+		{
+			"fieldname": "fuel_2",
+			"fieldtype": "Float",
+			"label": "Fuel 2"
+		},
+		{
+			"fieldname": "fuel_can_level_percent",
+			"fieldtype": "Int",
+			"label": "Fuel Can Level (%)"
+		},
+		{
+			"fieldname": "fuel_can_level_value",
+			"fieldtype": "Int",
+			"label": "Fuel Can Level (Raw Value)"
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Mella GPS Log",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"read": 1,
+			"role": "System Manager",
+			"report": 1,
+			"export": 1
+		},
+		{
+			"read": 1,
+			"role": "Fleet Manager",
+			"report": 1,
+			"export": 1
+		}
+	],
+	"sort_field": "timestamp",
+	"sort_order": "DESC",
+	"states": []
+}

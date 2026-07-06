@@ -1,0 +1,79 @@
+<html>
+<head>
+<style>
+	body { font-family: Arial, sans-serif; font-size: 11px; color: #222; }
+	h1 { font-size: 18px; margin-bottom: 0; }
+	h2 { font-size: 14px; margin-top: 24px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+	.meta { color: #666; margin-bottom: 16px; }
+	table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+	th, td { border: 1px solid #ddd; padding: 4px 6px; text-align: left; }
+	th { background: #f2f2f2; }
+</style>
+</head>
+<body>
+	<h1>Fleet Report - {{ month_label }}</h1>
+	<div class="meta">Generated on {{ generated_on }}</div>
+
+	<h2>Section 1: Fleet Summary</h2>
+	<table>
+		<tr>
+			<th>Vehicle</th>
+			<th>Distance (km)</th>
+			<th>Avg Speed (km/h)</th>
+			<th>Idle Hours</th>
+			<th>Stops &gt; Threshold</th>
+			<th>Fuel Consumed</th>
+			<th>Last Odometer</th>
+			<th>Offline Days</th>
+		</tr>
+		{% for row in fleet_summary %}
+		<tr>
+			<td>{{ row.vehicle_name }}</td>
+			<td>{{ row.distance_km }}</td>
+			<td>{{ row.avg_speed }}</td>
+			<td>{{ row.idle_hours }}</td>
+			<td>{{ row.stop_count }}</td>
+			<td>{{ row.fuel_consumed }}</td>
+			<td>{{ row.last_odometer }}</td>
+			<td>{{ row.offline_days }}</td>
+		</tr>
+		{% endfor %}
+	</table>
+
+	<h2>Section 2: Detailed Stop List</h2>
+	<table>
+		<tr>
+			<th>Vehicle</th>
+			<th>Start</th>
+			<th>End</th>
+			<th>Duration (min)</th>
+			<th>Avg Latitude</th>
+			<th>Avg Longitude</th>
+		</tr>
+		{% for stop in stop_details %}
+		<tr>
+			<td>{{ stop.vehicle_name }}</td>
+			<td>{{ stop.start_time }}</td>
+			<td>{{ stop.end_time }}</td>
+			<td>{{ stop.duration_minutes }}</td>
+			<td>{{ stop.average_latitude }}</td>
+			<td>{{ stop.average_longitude }}</td>
+		</tr>
+		{% endfor %}
+	</table>
+
+	<h2>Section 3: Offline Assets</h2>
+	<table>
+		<tr>
+			<th>Vehicle</th>
+			<th>Last Seen</th>
+		</tr>
+		{% for asset in offline_assets %}
+		<tr>
+			<td>{{ asset.vehicle_name }}</td>
+			<td>{{ asset.last_seen }}</td>
+		</tr>
+		{% endfor %}
+	</table>
+</body>
+</html>

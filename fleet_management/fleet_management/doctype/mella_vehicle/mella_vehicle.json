@@ -1,0 +1,172 @@
+{
+	"actions": [],
+	"allow_rename": 0,
+	"autoname": "field:imei",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"imei",
+		"vehicle_name",
+		"link_to_erp_vehicle",
+		"column_break_id",
+		"last_seen",
+		"offline_alert_sent",
+		"section_break_position",
+		"last_latitude",
+		"last_longitude",
+		"last_speed",
+		"column_break_position",
+		"engine_status",
+		"last_odometer",
+		"last_status_text",
+		"section_break_fuel",
+		"last_fuel_1",
+		"last_fuel_2",
+		"last_fuel_can_level_percent"
+	],
+	"fields": [
+		{
+			"fieldname": "imei",
+			"fieldtype": "Data",
+			"label": "IMEI",
+			"reqd": 1,
+			"unique": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "vehicle_name",
+			"fieldtype": "Data",
+			"label": "Vehicle Name / Plate",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "link_to_erp_vehicle",
+			"fieldtype": "Link",
+			"label": "Linked ERP Vehicle",
+			"options": "Vehicle"
+		},
+		{
+			"fieldname": "column_break_id",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "last_seen",
+			"fieldtype": "Datetime",
+			"label": "Last Seen",
+			"read_only": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "offline_alert_sent",
+			"fieldtype": "Check",
+			"label": "Offline Alert Sent",
+			"read_only": 1
+		},
+		{
+			"fieldname": "section_break_position",
+			"fieldtype": "Section Break",
+			"label": "Last Known Position"
+		},
+		{
+			"fieldname": "last_latitude",
+			"fieldtype": "Data",
+			"label": "Last Latitude",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_longitude",
+			"fieldtype": "Data",
+			"label": "Last Longitude",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_speed",
+			"fieldtype": "Float",
+			"label": "Last Speed (km/h)",
+			"read_only": 1
+		},
+		{
+			"fieldname": "column_break_position",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "engine_status",
+			"fieldtype": "Select",
+			"label": "Engine Status",
+			"options": "\non\noff",
+			"read_only": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "last_odometer",
+			"fieldtype": "Float",
+			"label": "Last Odometer (km)",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_status_text",
+			"fieldtype": "Data",
+			"label": "Last Status Text",
+			"read_only": 1
+		},
+		{
+			"fieldname": "section_break_fuel",
+			"fieldtype": "Section Break",
+			"label": "Fuel"
+		},
+		{
+			"fieldname": "last_fuel_1",
+			"fieldtype": "Float",
+			"label": "Last Fuel 1",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_fuel_2",
+			"fieldtype": "Float",
+			"label": "Last Fuel 2",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_fuel_can_level_percent",
+			"fieldtype": "Int",
+			"label": "Last Fuel Can Level (%)",
+			"read_only": 1
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Mella Vehicle",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": []
+}

@@ -1,0 +1,20 @@
+[
+	{
+		"imei": "TEST-MELLA-IMEI-0001",
+		"name": "TEST-MELLA-PLATE-001",
+		"odometer": "557.485",
+		"engine": "off",
+		"status": "Stopped 1 h 23 min 59 s",
+		"dt_server": "2026-05-28 12:08:07",
+		"dt_tracker": "2026-05-28 11:58:29",
+		"lat": "8.530247",
+		"lng": "39.239537",
+		"altitude": "1691",
+		"angle": "60",
+		"speed": "0",
+		"fuel_1": "0.09",
+		"fuel_2": "0.09",
+		"fuel_can_level_percent": null,
+		"fuel_can_level_value": null
+	}
+]

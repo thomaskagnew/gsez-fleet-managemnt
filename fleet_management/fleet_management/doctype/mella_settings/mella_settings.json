@@ -1,0 +1,128 @@
+{
+	"actions": [],
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"api_key",
+		"sync_interval_minutes",
+		"column_break_sync",
+		"last_sync_time",
+		"last_sync_status",
+		"consecutive_failure_count",
+		"section_break_stops",
+		"stop_threshold_minutes",
+		"offline_hours_threshold",
+		"section_break_notify",
+		"email_recipients",
+		"offline_alert_email"
+	],
+	"fields": [
+		{
+			"fieldname": "api_key",
+			"fieldtype": "Password",
+			"label": "Mella API Key",
+			"reqd": 1,
+			"description": "Stored encrypted. Never logged or displayed in plaintext by the connector."
+		},
+		{
+			"fieldname": "sync_interval_minutes",
+			"fieldtype": "Int",
+			"label": "Sync Interval (Minutes)",
+			"default": "3",
+			"reqd": 1
+		},
+		{
+			"fieldname": "column_break_sync",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "last_sync_time",
+			"fieldtype": "Datetime",
+			"label": "Last Sync Time",
+			"read_only": 1
+		},
+		{
+			"fieldname": "last_sync_status",
+			"fieldtype": "Select",
+			"label": "Last Sync Status",
+			"options": "\nSuccess\nFailed",
+			"read_only": 1
+		},
+		{
+			"fieldname": "consecutive_failure_count",
+			"fieldtype": "Int",
+			"label": "Consecutive Failure Count",
+			"read_only": 1,
+			"default": "0"
+		},
+		{
+			"fieldname": "section_break_stops",
+			"fieldtype": "Section Break",
+			"label": "Stop Detection & Offline Alerts"
+		},
+		{
+			"fieldname": "stop_threshold_minutes",
+			"fieldtype": "Int",
+			"label": "Stop Threshold (Minutes)",
+			"default": "20",
+			"reqd": 1
+		},
+		{
+			"fieldname": "offline_hours_threshold",
+			"fieldtype": "Int",
+			"label": "Offline Hours Threshold",
+			"default": "24",
+			"reqd": 1
+		},
+		{
+			"fieldname": "section_break_notify",
+			"fieldtype": "Section Break",
+			"label": "Notification Recipients"
+		},
+		{
+			"fieldname": "email_recipients",
+			"fieldtype": "Small Text",
+			"label": "Monthly Report Email Recipients",
+			"reqd": 1,
+			"description": "Comma or newline separated email addresses."
+		},
+		{
+			"fieldname": "offline_alert_email",
+			"fieldtype": "Data",
+			"label": "Offline Alert Email",
+			"options": "Email",
+			"reqd": 1
+		}
+	],
+	"issingle": 1,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Mella Settings",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"email": 1,
+			"print": 1,
+			"read": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"print": 1,
+			"read": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": []
+}

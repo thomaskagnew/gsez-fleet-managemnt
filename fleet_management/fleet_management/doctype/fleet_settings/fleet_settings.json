@@ -1,0 +1,85 @@
+{
+	"actions": [],
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"fuel_drop_alert_percent",
+		"maintenance_due_lookahead_days",
+		"default_department",
+		"section_break_vehicle_sync",
+		"default_vehicle_uom",
+		"default_fuel_type"
+	],
+	"fields": [
+		{
+			"fieldname": "fuel_drop_alert_percent",
+			"fieldtype": "Percent",
+			"label": "Fuel Drop Alert Threshold (%)",
+			"default": "30",
+			"description": "Raise a Fleet Alert when consumption drops more than this percent below the rolling average of the last 3 fuel logs for a vehicle."
+		},
+		{
+			"fieldname": "maintenance_due_lookahead_days",
+			"fieldtype": "Int",
+			"label": "Maintenance Due Lookahead (Days)",
+			"default": "14"
+		},
+		{
+			"fieldname": "default_department",
+			"fieldtype": "Link",
+			"label": "Default Department",
+			"options": "Department"
+		},
+		{
+			"fieldname": "section_break_vehicle_sync",
+			"fieldtype": "Section Break",
+			"label": "Mella ↔ Vehicle Sync Defaults"
+		},
+		{
+			"fieldname": "default_vehicle_uom",
+			"fieldtype": "Link",
+			"label": "Default UOM for Auto-Registered Vehicles",
+			"options": "UOM",
+			"default": "Unit",
+			"description": "Used when a Mella vehicle has no matching core Vehicle record and one must be auto-created (Vehicle.uom is mandatory)."
+		},
+		{
+			"fieldname": "default_fuel_type",
+			"fieldtype": "Select",
+			"label": "Default Fuel Type for Auto-Registered Vehicles",
+			"options": "Petrol\nDiesel\nNatural Gas\nElectric",
+			"default": "Diesel"
+		}
+	],
+	"issingle": 1,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Fleet Settings",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"create": 1,
+			"email": 1,
+			"print": 1,
+			"read": 1,
+			"role": "System Manager",
+			"share": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"print": 1,
+			"read": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": []
+}

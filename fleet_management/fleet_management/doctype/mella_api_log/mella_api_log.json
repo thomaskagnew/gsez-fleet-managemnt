@@ -1,0 +1,89 @@
+{
+	"actions": [],
+	"autoname": "hash",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"request_time",
+		"url",
+		"response_code",
+		"duration_ms",
+		"success",
+		"record_count",
+		"error"
+	],
+	"fields": [
+		{
+			"fieldname": "request_time",
+			"fieldtype": "Datetime",
+			"label": "Request Time",
+			"in_list_view": 1,
+			"read_only": 1
+		},
+		{
+			"fieldname": "url",
+			"fieldtype": "Data",
+			"label": "URL",
+			"read_only": 1,
+			"description": "API key is masked before storing."
+		},
+		{
+			"fieldname": "response_code",
+			"fieldtype": "Int",
+			"label": "Response Code",
+			"in_list_view": 1,
+			"read_only": 1
+		},
+		{
+			"fieldname": "duration_ms",
+			"fieldtype": "Int",
+			"label": "Duration (ms)",
+			"read_only": 1
+		},
+		{
+			"fieldname": "success",
+			"fieldtype": "Check",
+			"label": "Success",
+			"in_list_view": 1,
+			"read_only": 1
+		},
+		{
+			"fieldname": "record_count",
+			"fieldtype": "Int",
+			"label": "Record Count",
+			"read_only": 1
+		},
+		{
+			"fieldname": "error",
+			"fieldtype": "Text",
+			"label": "Error",
+			"read_only": 1
+		}
+	],
+	"in_create": 1,
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Mella API Log",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"read": 1,
+			"role": "System Manager",
+			"report": 1,
+			"export": 1
+		},
+		{
+			"read": 1,
+			"role": "Fleet Manager",
+			"report": 1,
+			"export": 1
+		}
+	],
+	"sort_field": "creation",
+	"sort_order": "DESC",
+	"states": []
+}

@@ -1,0 +1,97 @@
+{
+	"actions": [],
+	"autoname": "format:STOP-{YYYY}-{MM}-{#####}",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"imei",
+		"start_time",
+		"end_time",
+		"duration_minutes",
+		"section_break_location",
+		"average_latitude",
+		"average_longitude",
+		"address"
+	],
+	"fields": [
+		{
+			"fieldname": "imei",
+			"fieldtype": "Link",
+			"label": "Mella Vehicle",
+			"options": "Mella Vehicle",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "start_time",
+			"fieldtype": "Datetime",
+			"label": "Start Time",
+			"reqd": 1,
+			"in_list_view": 1,
+			"search_index": 1
+		},
+		{
+			"fieldname": "end_time",
+			"fieldtype": "Datetime",
+			"label": "End Time",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "duration_minutes",
+			"fieldtype": "Int",
+			"label": "Duration (Minutes)",
+			"read_only": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "section_break_location",
+			"fieldtype": "Section Break",
+			"label": "Location"
+		},
+		{
+			"fieldname": "average_latitude",
+			"fieldtype": "Data",
+			"label": "Average Latitude"
+		},
+		{
+			"fieldname": "average_longitude",
+			"fieldtype": "Data",
+			"label": "Average Longitude"
+		},
+		{
+			"fieldname": "address",
+			"fieldtype": "Small Text",
+			"label": "Address",
+			"description": "Reverse geocoding not implemented in this pass; left blank."
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Mella Stop",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"read": 1,
+			"write": 1,
+			"role": "System Manager",
+			"report": 1,
+			"export": 1
+		},
+		{
+			"read": 1,
+			"write": 1,
+			"role": "Fleet Manager",
+			"report": 1,
+			"export": 1
+		}
+	],
+	"sort_field": "start_time",
+	"sort_order": "DESC",
+	"states": []
+}

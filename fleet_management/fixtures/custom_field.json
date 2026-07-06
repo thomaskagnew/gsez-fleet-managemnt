@@ -1,0 +1,47 @@
+[
+	{
+		"doctype": "Custom Field",
+		"name": "Vehicle-tracking_source",
+		"dt": "Vehicle",
+		"fieldname": "tracking_source",
+		"fieldtype": "Select",
+		"label": "Tracking Source",
+		"options": "\nKanenus Hardware\nMella GPS\nNone",
+		"default": "None",
+		"insert_after": "location",
+		"module": "Fleet Management"
+	},
+	{
+		"doctype": "Custom Field",
+		"name": "Vehicle-mella_vehicle",
+		"dt": "Vehicle",
+		"fieldname": "mella_vehicle",
+		"fieldtype": "Link",
+		"label": "Mella Vehicle",
+		"options": "Mella Vehicle",
+		"depends_on": "eval:doc.tracking_source==\"Mella GPS\"",
+		"insert_after": "tracking_source",
+		"module": "Fleet Management"
+	},
+	{
+		"doctype": "Custom Field",
+		"name": "Vehicle-department",
+		"dt": "Vehicle",
+		"fieldname": "department",
+		"fieldtype": "Link",
+		"label": "Department",
+		"options": "Department",
+		"insert_after": "mella_vehicle",
+		"module": "Fleet Management"
+	},
+	{
+		"doctype": "Custom Field",
+		"name": "Vehicle-fleet_manager_notes",
+		"dt": "Vehicle",
+		"fieldname": "fleet_manager_notes",
+		"fieldtype": "Small Text",
+		"label": "Fleet Manager Notes",
+		"insert_after": "department",
+		"module": "Fleet Management"
+	}
+]

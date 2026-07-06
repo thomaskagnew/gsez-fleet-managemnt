@@ -1,0 +1,212 @@
+{
+	"actions": [],
+	"allow_rename": 1,
+	"autoname": "format:VREQ-{YYYY}-{MM}-{#####}",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"is_submittable": 1,
+	"field_order": [
+		"requested_by",
+		"department",
+		"status",
+		"purpose",
+		"section_break_schedule",
+		"trip_date",
+		"expected_start_time",
+		"expected_end_time",
+		"column_break_trip",
+		"destination",
+		"num_passengers",
+		"preferred_vehicle_type",
+		"section_break_approval",
+		"approved_by",
+		"approved_on",
+		"rejection_reason",
+		"section_break_assignment",
+		"assigned_vehicle",
+		"assigned_driver",
+		"fleet_trip",
+		"amended_from"
+	],
+	"fields": [
+		{
+			"fieldname": "requested_by",
+			"fieldtype": "Link",
+			"label": "Requested By",
+			"options": "User",
+			"default": "__user",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "department",
+			"fieldtype": "Link",
+			"label": "Department",
+			"options": "Department",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "status",
+			"fieldtype": "Select",
+			"label": "Status",
+			"options": "Draft\nPending Approval\nApproved\nRejected\nAssigned\nCancelled",
+			"default": "Draft",
+			"read_only": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "purpose",
+			"fieldtype": "Small Text",
+			"label": "Purpose"
+		},
+		{
+			"fieldname": "section_break_schedule",
+			"fieldtype": "Section Break",
+			"label": "Trip Schedule"
+		},
+		{
+			"fieldname": "trip_date",
+			"fieldtype": "Date",
+			"label": "Trip Date",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "expected_start_time",
+			"fieldtype": "Time",
+			"label": "Expected Start Time"
+		},
+		{
+			"fieldname": "expected_end_time",
+			"fieldtype": "Time",
+			"label": "Expected End Time"
+		},
+		{
+			"fieldname": "column_break_trip",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "destination",
+			"fieldtype": "Data",
+			"label": "Destination"
+		},
+		{
+			"fieldname": "num_passengers",
+			"fieldtype": "Int",
+			"label": "Number of Passengers"
+		},
+		{
+			"fieldname": "preferred_vehicle_type",
+			"fieldtype": "Data",
+			"label": "Preferred Vehicle Type"
+		},
+		{
+			"fieldname": "section_break_approval",
+			"fieldtype": "Section Break",
+			"label": "Approval"
+		},
+		{
+			"fieldname": "approved_by",
+			"fieldtype": "Link",
+			"label": "Approved By",
+			"options": "User",
+			"read_only": 1
+		},
+		{
+			"fieldname": "approved_on",
+			"fieldtype": "Datetime",
+			"label": "Approved On",
+			"read_only": 1
+		},
+		{
+			"fieldname": "rejection_reason",
+			"fieldtype": "Small Text",
+			"label": "Rejection Reason",
+			"read_only": 1
+		},
+		{
+			"fieldname": "section_break_assignment",
+			"fieldtype": "Section Break",
+			"label": "Assignment"
+		},
+		{
+			"fieldname": "assigned_vehicle",
+			"fieldtype": "Link",
+			"label": "Assigned Vehicle",
+			"options": "Vehicle",
+			"read_only": 1
+		},
+		{
+			"fieldname": "assigned_driver",
+			"fieldtype": "Link",
+			"label": "Assigned Driver",
+			"options": "Employee",
+			"read_only": 1
+		},
+		{
+			"fieldname": "fleet_trip",
+			"fieldtype": "Link",
+			"label": "Fleet Trip",
+			"options": "Fleet Trip",
+			"read_only": 1
+		},
+		{
+			"fieldname": "amended_from",
+			"fieldtype": "Link",
+			"label": "Amended From",
+			"options": "Vehicle Request",
+			"read_only": 1
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Vehicle Request",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"amend": 1,
+			"cancel": 1,
+			"create": 1,
+			"delete": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "System Manager",
+			"share": 1,
+			"submit": 1,
+			"write": 1
+		},
+		{
+			"amend": 1,
+			"cancel": 1,
+			"create": 1,
+			"email": 1,
+			"export": 1,
+			"print": 1,
+			"read": 1,
+			"report": 1,
+			"role": "Fleet Manager",
+			"share": 1,
+			"submit": 1,
+			"write": 1
+		},
+		{
+			"create": 1,
+			"email": 1,
+			"if_owner": 1,
+			"print": 1,
+			"read": 1,
+			"role": "Employee",
+			"submit": 1,
+			"write": 1
+		}
+	],
+	"sort_field": "modified",
+	"sort_order": "DESC",
+	"states": []
+}

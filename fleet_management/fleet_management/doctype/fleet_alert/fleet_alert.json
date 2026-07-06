@@ -1,0 +1,111 @@
+{
+	"actions": [],
+	"autoname": "hash",
+	"creation": "2026-07-05 00:00:00.000000",
+	"doctype": "DocType",
+	"engine": "InnoDB",
+	"field_order": [
+		"alert_type",
+		"severity",
+		"vehicle",
+		"mella_vehicle",
+		"message",
+		"raised_on",
+		"column_break_resolution",
+		"resolved",
+		"resolved_on",
+		"resolved_by"
+	],
+	"fields": [
+		{
+			"fieldname": "alert_type",
+			"fieldtype": "Select",
+			"label": "Alert Type",
+			"options": "Maintenance Due\nDocument Expiry\nSudden Fuel Drop\nMella Offline Asset\nMella Sync Failure\nVehicle Auto-Registered",
+			"reqd": 1,
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "severity",
+			"fieldtype": "Select",
+			"label": "Severity",
+			"options": "Low\nMedium\nHigh",
+			"default": "Medium",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "vehicle",
+			"fieldtype": "Link",
+			"label": "Vehicle",
+			"options": "Vehicle"
+		},
+		{
+			"fieldname": "mella_vehicle",
+			"fieldtype": "Link",
+			"label": "Mella Vehicle",
+			"options": "Mella Vehicle"
+		},
+		{
+			"fieldname": "message",
+			"fieldtype": "Small Text",
+			"label": "Message",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "raised_on",
+			"fieldtype": "Datetime",
+			"label": "Raised On",
+			"default": "now",
+			"read_only": 1
+		},
+		{
+			"fieldname": "column_break_resolution",
+			"fieldtype": "Column Break"
+		},
+		{
+			"fieldname": "resolved",
+			"fieldtype": "Check",
+			"label": "Resolved",
+			"in_list_view": 1
+		},
+		{
+			"fieldname": "resolved_on",
+			"fieldtype": "Datetime",
+			"label": "Resolved On",
+			"read_only": 1
+		},
+		{
+			"fieldname": "resolved_by",
+			"fieldtype": "Link",
+			"label": "Resolved By",
+			"options": "User",
+			"read_only": 1
+		}
+	],
+	"index_web_pages_for_search": 0,
+	"links": [],
+	"modified": "2026-07-05 00:00:00.000000",
+	"modified_by": "Administrator",
+	"module": "Fleet Management",
+	"name": "Fleet Alert",
+	"owner": "Administrator",
+	"permissions": [
+		{
+			"read": 1,
+			"write": 1,
+			"role": "System Manager",
+			"report": 1,
+			"export": 1
+		},
+		{
+			"read": 1,
+			"write": 1,
+			"role": "Fleet Manager",
+			"report": 1,
+			"export": 1
+		}
+	],
+	"sort_field": "raised_on",
+	"sort_order": "DESC",
+	"states": []
+}
