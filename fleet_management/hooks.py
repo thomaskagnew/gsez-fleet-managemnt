@@ -33,7 +33,7 @@ scheduler_events = {
 	"cron": {
 		"* * * * *": ["fleet_management.fleet_management.mella.connector.sync"],
 		"0 2 * * *": ["fleet_management.fleet_management.mella.stop_detection.run"],
-		"0 6 * * *": ["fleet_management.fleet_management.mella.offline_alerts.run"],
+		# "0 6 * * *": ["fleet_management.fleet_management.mella.offline_alerts.run"],
 		"0 1 1 * *": ["fleet_management.fleet_management.mella.monthly_report.run"],
 	},
 	"daily": [
